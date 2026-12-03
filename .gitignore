@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+~$*.xlsx
+.DS_Store
+Thumbs.db
+.venv/
+.pytest_cache/
+INTERVIEW_PREP.md
